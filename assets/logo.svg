@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" role="img" aria-labelledby="worthyLogoTitle">
+  <title id="worthyLogoTitle">Worthy Capital</title>
+
+  <!-- ghosted W layer -->
+  <polyline points="18,22 40,86 63,32 86,86 108,22"
+    fill="none" stroke="#F5F5F7" stroke-opacity="0.18"
+    stroke-width="12" stroke-linejoin="round" stroke-linecap="round"
+    transform="translate(8,-7)"/>
+
+  <!-- primary W mark -->
+  <polyline points="10,15 32,82 55,28 78,82 100,15"
+    fill="none" stroke="#6C63FF"
+    stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- wordmark -->
+  <text x="126" y="60" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="42" font-weight="800" fill="#8B84FF" letter-spacing="-0.5">worthy</text>
+
+  <!-- divider -->
+  <line x1="272" y1="22" x2="272" y2="78" stroke="#4a4a52" stroke-width="2"/>
+
+  <!-- sub wordmark -->
+  <text x="292" y="58" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="22" font-weight="700" fill="#F5F5F7" letter-spacing="4">CAPITAL</text>
+</svg>
